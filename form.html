@@ -1,0 +1,73 @@
+{error_html}
+
+<section class="app-shell">
+<form class="profile-card" action="/recommend" method="post">
+    <section class="panel">
+        <h2>Create Your Skin Profile</h2>
+        <p>Enter your details or use the quiz to estimate your skin type.</p>
+        <label>
+            Name
+            <input name="name" type="text" value="{name}" placeholder="Enter your name" required>
+        </label>
+        <label>
+            Age
+            <input name="age" type="number" min="8" max="100" value="{age}" placeholder="18" required>
+        </label>
+        <label>
+            Manual Skin Type
+            <select name="skin_type" required>
+                <option value="">Choose skin type</option>
+                {skin_type_options}
+            </select>
+        </label>
+        <label>
+            Main Concern
+            <select name="concern" required>
+                <option value="">Choose concern</option>
+                {concern_options}
+            </select>
+        </label>
+        <label>
+            Budget
+            <select name="budget" required>
+                <option value="">Choose budget</option>
+                {budget_options}
+            </select>
+        </label>
+    </section>
+
+    <section class="panel">
+        <h2>Skin Type Quiz</h2>
+        <fieldset>
+            <legend>Does your face become oily after a few hours?</legend>
+            <label class="choice"><input type="radio" name="quiz_oily" value="yes"{oily_yes} required> Yes</label>
+            <label class="choice"><input type="radio" name="quiz_oily" value="no"{oily_no}> No</label>
+        </fieldset>
+        <fieldset>
+            <legend>Does your skin feel tight after washing?</legend>
+            <label class="choice"><input type="radio" name="quiz_tight" value="yes"{tight_yes} required> Yes</label>
+            <label class="choice"><input type="radio" name="quiz_tight" value="no"{tight_no}> No</label>
+        </fieldset>
+        <fieldset>
+            <legend>Is your skin easily irritated?</legend>
+            <label class="choice"><input type="radio" name="quiz_irritated" value="yes"{irritated_yes} required> Yes</label>
+            <label class="choice"><input type="radio" name="quiz_irritated" value="no"{irritated_no}> No</label>
+        </fieldset>
+        <fieldset>
+            <legend>Are your cheeks dry while your T-zone gets oily?</legend>
+            <label class="choice"><input type="radio" name="quiz_cheeks" value="yes"{cheeks_yes} required> Yes</label>
+            <label class="choice"><input type="radio" name="quiz_cheeks" value="no"{cheeks_no}> No</label>
+        </fieldset>
+    </section>
+
+    <div class="actions">
+        <button type="submit">Generate Routine</button>
+    </div>
+</form>
+
+<section class="report-card empty-report">
+    <div class="sparkle" aria-hidden="true">✦</div>
+    <h2>Your glow report will appear here</h2>
+    <p>Fill the form and generate your personalized routine.</p>
+</section>
+</section>

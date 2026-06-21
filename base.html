@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="beauty-icons" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <i>✦</i>
+        </div>
+        <div>
+            <p class="kicker">AI-inspired skincare assistant</p>
+            <h1>🌸 Glow Diary 🌸</h1>
+            <p>Your Personal Skincare Companion</p>
+        </div>
+    </header>
+    <main>
+        {{ content }}
+    </main>
+    <aside class="fact-bar">
+        <strong>Skincare fact:</strong> {{ random_fact }}
+    </aside>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<section class="app-shell">
+    <aside class="profile-card summary-card">
+        <section class="panel">
+            <p class="kicker">Personal report</p>
+            <h2>{name}</h2>
+            <dl class="mini-profile">
+                <div><dt>Manual Type</dt><dd>{chosen_skin_type}</dd></div>
+                <div><dt>Quiz Estimate</dt><dd>{estimated_skin_type}</dd></div>
+                <div><dt>Age Plan</dt><dd>{age_group}</dd></div>
+            </dl>
+            <p>{age_advice}</p>
+        </section>
+        <section class="panel score-panel">
+            <h2>Skin Health</h2>
+            <div class="score-ring">
+                <span>{score}</span>
+                <small>/100</small>
+            </div>
+            <p>{score_message}</p>
+        </section>
+        <form action="/download" method="post" class="download-panel compact-download">
+            <textarea name="report_cache" aria-label="Report preview" readonly>{report_text}</textarea>
+            <input type="hidden" name="name" value="{name}">
+            <input type="hidden" name="age" value="{age}">
+            <input type="hidden" name="skin_type" value="{skin_type}">
+            <input type="hidden" name="concern" value="{concern}">
+            <input type="hidden" name="budget" value="{budget}">
+            <input type="hidden" name="quiz_oily" value="{quiz_oily}">
+            <input type="hidden" name="quiz_tight" value="{quiz_tight}">
+            <input type="hidden" name="quiz_irritated" value="{quiz_irritated}">
+            <input type="hidden" name="quiz_cheeks" value="{quiz_cheeks}">
+            <button type="button" onclick="history.back()">Edit Details</button>
+            <button type="submit" formaction="/download">Download Report</button>
+        </form>
+    </aside>
+
+    <section class="report-card">
+        <section class="panel">
+            <h2>Morning Routine</h2>
+            <ul class="step-list">{morning_routine}</ul>
+        </section>
+        <section class="panel">
+            <h2>Night Routine</h2>
+            <ul class="step-list">{night_routine}</ul>
+        </section>
+        <section class="panel">
+            <h2>Product Recommendations</h2>
+            <div class="products">{products}{face_mask}</div>
+        </section>
+        <section class="panel">
+            <h2>Weekly Skincare Planner</h2>
+            <ul class="planner">{weekly_planner}</ul>
+        </section>
+        <section class="two-column">
+            <article class="panel">
+                <h2>Do's</h2>
+                <ul class="soft-list">{dos}</ul>
+            </article>
+            <article class="panel">
+                <h2>Don'ts</h2>
+                <ul class="soft-list">{donts}</ul>
+            </article>
+        </section>
+        <section class="panel">
+            <h2>Suggestions</h2>
+            <ul class="soft-list">{score_suggestions}</ul>
+        </section>
+    </section>
+</section>
